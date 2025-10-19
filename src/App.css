@@ -1,0 +1,83 @@
+body {
+  background: linear-gradient(180deg, #ffcb05 0%, #3b4cca 100%);
+  color: #fff;
+  font-family: "Segoe UI", Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+.app-container {
+  text-align: center;
+  padding: 20px;
+}
+
+.header {
+  margin-bottom: 30px;
+}
+
+.header h1 {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+  text-shadow: 2px 2px 5px #000;
+}
+
+.contenedor-api {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.buscador input {
+  padding: 10px;
+  width: 250px;
+  border-radius: 10px;
+  border: none;
+  margin-bottom: 15px;
+  text-align: center;
+}
+
+.boton-ordenar {
+  background-color: #ff0000;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 10px;
+  cursor: pointer;
+  margin-bottom: 20px;
+  font-weight: bold;
+}
+
+.boton-ordenar:hover {
+  background-color: #cc0000;
+}
+
+.grid-personajes {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 20px;
+  width: 90%;
+  max-width: 1000px;
+}
+
+.card {
+  background-color: rgba(0, 0, 0, 0.3);
+  border-radius: 15px;
+  padding: 15px;
+  box-shadow: 0 0 10px rgba(255, 255, 255, 0.2);
+  transition: transform 0.2s;
+}
+
+.card:hover {
+  transform: scale(1.05);
+}
+
+.card img {
+  width: 100%;
+  border-radius: 10px;
+  background-color: white;
+}
+
+.card h3 {
+  margin: 10px 0 5px 0;
+  text-transform: capitalize;
+}
